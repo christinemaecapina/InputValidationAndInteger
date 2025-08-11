@@ -1,0 +1,25 @@
+import 'dart:io';
+
+//Act 4
+ void main() {
+ 
+   print("Enter your name");
+   String? name = stdin.readLineSync();
+   print("The entered name is ${name}");
+
+   print("Enter your Email");
+   String? Email = stdin.readLineSync();
+   print("The entered name is ${Email}");
+  
+   print("Enter your Address");
+   String? Address = stdin.readLineSync();
+   print("The entered name is ${Address}");
+
+   print("Enter your Course");
+   String? Course = stdin.readLineSync();
+   print("The entered name is ${Course}");
+
+   print("Views Profile View");
+   print("The entered name is ${name} , The entered name is ${Email} , The entered name is ${Address} , The entered name is ${Course} ");
+
+}
